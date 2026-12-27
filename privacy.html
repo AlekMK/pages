@@ -1,13 +1,52 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1">
-    <title>NotchUno</title>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>NotchUno privacy policy</title>
+<style>
+  :root { color-scheme: light dark; }
+  body { font: 16px/1.6 "Segoe UI", system-ui, sans-serif; max-width: 46rem; margin: 0 auto; padding: 2rem 1rem; }
+  h1, h2 { line-height: 1.25; }
+  h2 { margin-top: 2rem; }
+  .table { overflow-x: auto; }
+  table { border-collapse: collapse; width: 100%; }
+  th, td { border: 1px solid #8886; padding: .5rem .75rem; text-align: left; vertical-align: top; }
+</style>
 </head>
 <body>
-    <h1>NotchUno</h1>
-    <p>Welcome to the official NotchUno website.</p>
-    <p>Dynamic Island and productivity tools for Windows.</p>
+<h1>NotchUno privacy policy</h1>
+<p>Last updated: 27 December 2026</p>
+<p>NotchUno is a Windows app published by Aleksandar Stolevski. It has no accounts, ads or analytics, and it does not send your information over the internet. The publisher does not receive it, and it is not shared with or sold to anyone.</p>
+<h2>What NotchUno reads on your PC</h2>
+<div class="table"><table>
+<thead><tr><th>Information</th><th>Why</th><th>Stored</th></tr></thead>
+<tbody>
+<tr><td>Text you copy</td><td>Clipboard history (the last 10 texts)</td><td>In memory only, cleared when the app closes. Copies marked private by password managers are skipped</td></tr>
+<tr><td>Notes you add</td><td>So you can copy them later</td><td>On your PC, as plain text in <code>notes.json</code></td></tr>
+<tr><td>Title, artist and cover art of what is playing</td><td>Media controls</td><td>Not stored</td></tr>
+<tr><td>Installed apps, and what you type in app search</td><td>To find and start an app</td><td>Search text is not stored. The apps last opened this way are remembered in <code>settings.json</code></td></tr>
+<tr><td>Which apps are using the microphone or camera</td><td>Activity popups</td><td>NotchUno does not record audio or video. See "Logs"</td></tr>
+<tr><td>Caps Lock and Num Lock state, battery and charger state, Bluetooth state and device names, volume and output device</td><td>Status and popups</td><td>Not stored, except in logs as described below</td></tr>
+<tr><td>Your choices, such as skin and position</td><td>To remember them</td><td>On your PC, in <code>settings.json</code></td></tr>
+</tbody>
+</table></div>
+<h2>Logs</h2>
+<p>Logging is off unless you turn it on with <strong>Enable logging</strong> in the tray menu. While it is on, <code>notchuno.log</code> records what the app does and any errors. It can include popup titles, device and app names, and file paths that contain your Windows user name. Copied text and notes are not written to it.</p>
+<p>If the app crashes, the error is recorded in <code>notchuno.log</code> even while logging is off.</p>
+<p>The log stays on your PC and is limited to about 5 MB. Nothing is sent unless you choose to send the file to someone.</p>
+<h2>Your controls</h2>
+<ul>
+<li>Open your files with <strong>Open settings folder</strong> in the tray menu, and read, edit or delete them.</li>
+<li>Delete a note in the app, or clear the clipboard history.</li>
+<li>Turn off clipboard history by setting <code>ClipboardHistory</code> to <code>false</code> in <code>settings.json</code>, then restart.</li>
+<li>Turn popups off with <strong>Activity popups</strong>, and logging off with <strong>Enable logging</strong>.</li>
+<li>Stop NotchUno starting with Windows with <strong>Start with Windows</strong>.</li>
+<li>Uninstalling the Microsoft Store version removes its settings, notes and log.</li>
+</ul>
+<h2>Changes</h2>
+<p>This page is updated when the app starts handling information differently.</p>
+<h2>Contact</h2>
+<p><a href="mailto:stolevskimkd@live.com">stolevskimkd@live.com</a></p>
 </body>
 </html>
